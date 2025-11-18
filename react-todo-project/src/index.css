@@ -1,0 +1,32 @@
+:root{
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111827;
+  padding:24px;
+}
+.app-container{
+  max-width:900px;
+  margin:0 auto;
+}
+header{
+  text-align:center;
+  margin-bottom:18px;
+}
+main{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+/* small responsive layout */
+@media (max-width:600px){
+  body{padding:12px}
+}
